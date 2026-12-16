@@ -31,8 +31,8 @@ PostgreSQL | MySQL | XGBoost | ChromaDB | Docker | AWS | Linux
   <a href="https://www.linkedin.com/in/ashwani30" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-ashwani30-0D1117?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-DSA%20Practice-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+  <a href="https://leetcode.com/u/ashwani_kumar_mishra/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-ashwani__kumar__mishra-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
   </a>
   <a href="mailto:ashwani.k.mishra02@gmail.com">
     <img src="https://img.shields.io/badge/Email-ashwani.k.mishra02%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
